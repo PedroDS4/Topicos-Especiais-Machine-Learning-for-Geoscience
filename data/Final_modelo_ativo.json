@@ -1,0 +1,14 @@
+{
+  "run_tag": "Final_HiperparamSelection_ens5",
+  "normalizacao": "padrao",
+  "modelos": [
+    "Final_HiperparamSelection_ens5_s0.keras",
+    "Final_HiperparamSelection_ens5_s1.keras",
+    "Final_HiperparamSelection_ens5_s2.keras",
+    "Final_HiperparamSelection_ens5_s3.keras",
+    "Final_HiperparamSelection_ens5_s4.keras"
+  ],
+  "scaling": "Final_HiperparamSelection_ens5_scaling.npz",
+  "n_iter_irls": 100,
+  "origem": "V5 reutilizada"
+}
