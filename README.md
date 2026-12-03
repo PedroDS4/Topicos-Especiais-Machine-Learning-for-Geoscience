@@ -4,6 +4,19 @@ Estimação supervisionada de (p, λ) da deconvolução sísmica IRLS com norma 
 
 A ideia é simples: o GA encontra bons (p, λ), mas custa caro (≈ 29 min por traço). A CNN aprende a imitar o GA e estima os parâmetros em ~11 ms por traço, depois do treino offline.
 
+
+## Instruções de Execução do Código:
+
+Todos os códigos foram executados no google colab, com integração do google drive.
+Se for rodar o código, troque o path
+
+Path('/content/drive/MyDrive/Deep_Learning_Parameter_Estimation')
+
+pelo path aonde você deseja salvar e obter os arquivos salvos, em ambos os notebooks.
+
+Dado do Alaska pré-empilhamento (não coube no repositório): https://drive.google.com/file/d/1TiwrXjyN1TZYvigR6iQz7ifgfSdmVy0A/view?usp=sharing
+
+
 ## Problema
 
 Modelo convolucional com ruído α-estável:
